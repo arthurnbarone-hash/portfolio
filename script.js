@@ -64,7 +64,7 @@
     }
   }
 
-  type();
+  if (el) type();
 
   // Header: fundo ao rolar
   var header = document.querySelector(".site-header");

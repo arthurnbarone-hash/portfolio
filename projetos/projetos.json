@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "blooming-languages",
+    "nome": "Blooming Languages",
+    "descricao": "Projeto de rebranding da Blooming Languages: nova identidade visual, aplicações e diretrizes da marca.",
+    "meta": {"Cliente": "Blooming Languages", "Projeto": "Rebranding", "Ano": "2026"},
+    "cor_fundo": "#1f3d2f",
+    "cor_destaque": "#f0a81a",
+    "embed": ""
+  },
+  {
+    "slug": "grava-arquitetura",
+    "nome": "Grava Arquitetura",
+    "descricao": "Identidade visual desenvolvida para a Grava Arquitetura: logotipo, paleta, tipografia e aplicações.",
+    "meta": {"Cliente": "Grava Arquitetura", "Projeto": "Identidade visual"},
+    "cor_fundo": "#1c2225",
+    "cor_destaque": "#f1ede4",
+    "embed": ""
+  },
+  {
+    "slug": "gestao-azul",
+    "nome": "Gestão Azul",
+    "descricao": "Identidade visual desenvolvida para a Gestão Azul: logotipo, paleta, tipografia e aplicações.",
+    "meta": {"Cliente": "Gestão Azul", "Projeto": "Identidade visual"},
+    "cor_fundo": "#0f2650",
+    "cor_destaque": "#5b9bff",
+    "embed": ""
+  },
+  {
+    "slug": "gaviolatta",
+    "nome": "Gaviolatta",
+    "descricao": "Identidade visual da Gaviolatta, confeitaria gourmet: logotipo, ícones, paleta e aplicações.",
+    "meta": {"Cliente": "Gaviolatta", "Projeto": "Identidade visual", "Segmento": "Confeitaria gourmet"},
+    "cor_fundo": "#234a42",
+    "cor_destaque": "#efe4d6",
+    "embed": ""
+  }
+]
