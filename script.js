@@ -66,15 +66,78 @@
 
   type();
 
-  document.querySelectorAll(".menu a").forEach(function (link) {
+  // Header: fundo ao rolar
+  var header = document.querySelector(".site-header");
+  function onScroll() {
+    header.classList.toggle("scrolled", window.scrollY > 20);
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  // Menu mobile
+  var toggle = document.querySelector(".nav-toggle");
+  var nav = document.getElementById("site-nav");
+  function setMenu(open) {
+    nav.classList.toggle("open", open);
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    toggle.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
+    document.body.classList.toggle("menu-open", open);
+  }
+  toggle.addEventListener("click", function () {
+    setMenu(!nav.classList.contains("open"));
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") setMenu(false);
+  });
+
+  // Rolagem suave para todos os links internos
+  document.querySelectorAll('a[href^="#"]').forEach(function (link) {
     link.addEventListener("click", function (e) {
-      e.preventDefault();
       var target = document.querySelector(this.getAttribute("href"));
       if (target) {
+        e.preventDefault();
+        setMenu(false);
         target.scrollIntoView({ behavior: "smooth" });
       }
     });
   });
+
+  // Link ativo conforme a seção visível
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll("a"));
+  if ("IntersectionObserver" in window) {
+    var sectionObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        var id = "#" + entry.target.id;
+        navLinks.forEach(function (a) {
+          a.classList.toggle("active", a.getAttribute("href") === id);
+        });
+      });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    document.querySelectorAll("main section[id]").forEach(function (sec) {
+      sectionObserver.observe(sec);
+    });
+
+    // Animação de entrada
+    var revealObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll(".reveal").forEach(function (el, idx) {
+      if (el.parentElement.classList.contains("servicos")) {
+        el.style.transitionDelay = (Array.prototype.indexOf.call(el.parentElement.children, el) * 50) + "ms";
+      }
+      revealObserver.observe(el);
+    });
+  } else {
+    document.querySelectorAll(".reveal").forEach(function (el) {
+      el.classList.add("visible");
+    });
+  }
 
   var carousel = document.getElementById("sobre-carousel");
   if (carousel) {
