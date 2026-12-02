@@ -1,0 +1,159 @@
+[
+  {
+    "slug": "blooming-languages",
+    "nome": "Blooming Languages",
+    "descricao": "Rebranding da Blooming Languages, escola de idiomas: um girassol que floresce como quem aprende.",
+    "meta": {
+      "Cliente": "Blooming Languages",
+      "Projeto": "Rebranding",
+      "Segmento": "Escola de idiomas",
+      "Ano": "2026"
+    },
+    "cor_fundo": "#1f3b2d",
+    "cor_destaque": "#eaa108",
+    "conceito": [
+      "Blooming significa florescer, e o girassol foi a representação escolhida para traduzir a marca. Aprender um idioma é um processo, como a semente que vira flor; e, assim como o girassol busca a luz do sol, o aluno busca novos conhecimentos e culturas. As 8 pétalas representam as 8 professoras que fazem parte da Blooming.",
+      "As combinações do logo adaptam a marca a cada público: a versão com o mascote e o nome em arco é lúdica, ideal para kids; a empilhada traz diferenciação e ousadia para os teens; a horizontal, mais sóbria, conversa com adults.",
+      "O girassol ganhou vida como mascote, com poses e um conjunto de expressões que dão personalidade à marca nas aplicações: fachada, pôsteres, adesivos, uniformes, material didático e papelaria.",
+      "O verde foi mantido da identidade anterior, preservando a associação com a marca antiga, e ganhou tons que trazem calor e energia. Na tipografia, a Neulis Cursive traz uma brincabilidade atual e sóbria, complementada pela Bebas Neue Pro, que cria hierarquia e legibilidade."
+    ],
+    "paleta": [
+      "#eaa108",
+      "#1f3b2d",
+      "#faf6ee",
+      "#fbc439",
+      "#2c1310",
+      "#3e5939",
+      "#161412"
+    ],
+    "slides": [
+      "s-01.jpg",
+      "s-02.jpg",
+      "s-03.jpg",
+      "s-04.jpg",
+      "s-05.jpg",
+      "s-06.jpg",
+      "s-07.jpg",
+      "s-08.jpg",
+      "s-09.jpg",
+      "s-10.jpg",
+      "s-11.jpg",
+      "s-12.jpg",
+      "s-13.jpg",
+      "s-14.jpg",
+      "s-15.jpg"
+    ]
+  },
+  {
+    "slug": "grava-arquitetura",
+    "nome": "Grava Arquitetura",
+    "descricao": "Identidade visual do Grava, escritório de arquitetura criado por Isabela e Lucas, amigos de faculdade.",
+    "meta": {
+      "Cliente": "Grava Arquitetura",
+      "Projeto": "Identidade visual",
+      "Segmento": "Arquitetura e urbanismo"
+    },
+    "cor_fundo": "#121718",
+    "cor_destaque": "#ebc20c",
+    "conceito": [
+      "Grava, em espanhol, significa cascalho: um material amplamente utilizado na construção civil e em projetos de engenharia e arquitetura, seja como o início, parte ou final de algo.",
+      "A marca foi desenvolvida a partir desse conceito: algo sólido, marcante, presente e estruturado, e que mesmo com semelhanças e características em comum, são únicos e diferentes entre si. O objetivo é ser algo que permaneça na memória, guardado.",
+      "Por isso o “G”, inicial da marca, lembra um clipe de papel, objeto usado há muitos anos e que não cai em desuso, com o mesmo objetivo de guardar e juntar informações que precisam ser lembradas."
+    ],
+    "paleta": [
+      "#121718",
+      "#f7f8ed",
+      "#ebc20c"
+    ],
+    "slides": [
+      "p-01.jpg",
+      "p-02.jpg",
+      "p-03.jpg",
+      "p-04.jpg",
+      "p-05.jpg",
+      "p-06.jpg",
+      "p-07.jpg",
+      "p-08.jpg",
+      "p-09.jpg",
+      "p-10.jpg",
+      "p-11.jpg",
+      "p-12.jpg"
+    ]
+  },
+  {
+    "slug": "gestao-azul",
+    "nome": "Gestão Azul",
+    "descricao": "Identidade visual da Gestão Azul, empresa que ajuda novos negócios a terem uma gestão estruturada e a crescer.",
+    "meta": {
+      "Cliente": "Gestão Azul",
+      "Projeto": "Identidade visual",
+      "Segmento": "Gestão empresarial"
+    },
+    "cor_fundo": "#0a2147",
+    "cor_destaque": "#ffffff",
+    "conceito": [
+      "A Gestão Azul é uma empresa criada por três mulheres com a intenção de ajudar novas empresas a terem um negócio mais estruturado e a crescer. Para representá-las, três setas fazem parte da logo.",
+      "Esse objetivo deu nome à empresa e definiu as cores: uma gestão bem estruturada e desenvolvida ajuda a empresa a estar financeiramente no azul. A fonte arredondada com cantos quadrados traz jovialidade, sofisticação, simplicidade e acessibilidade.",
+      "O azul escuro transmite confiança, conhecimento e compromisso; o azul claro, criatividade e inspiração; o branco acinzentado, sobriedade e verdade. O laranja entra como cor complementar de entusiasmo e vitalidade. A textura de linhas topográficas remete a elevações, assim como um alvo: o menor círculo vale mais pontos."
+    ],
+    "paleta": [
+      "#f7f6f3",
+      "#0a2147",
+      "#0165da",
+      "#e5711d"
+    ],
+    "slides": [
+      "p-01.jpg",
+      "p-02.jpg",
+      "p-03.jpg",
+      "p-04.jpg",
+      "p-05.jpg",
+      "p-06.jpg",
+      "p-07.jpg",
+      "p-08.jpg",
+      "p-09.jpg",
+      "p-10.jpg"
+    ]
+  },
+  {
+    "slug": "gaviolatta",
+    "nome": "Gaviolatta",
+    "descricao": "Rebranding da Gaviolatta, confeitaria gourmet que nasceu da paixão por brigadeiros.",
+    "meta": {
+      "Cliente": "Gaviolatta",
+      "Projeto": "Rebranding",
+      "Segmento": "Confeitaria gourmet"
+    },
+    "cor_fundo": "#00453d",
+    "cor_destaque": "#e7e3dc",
+    "conceito": [
+      "A Gaviolatta é uma confeitaria gourmet que preza pela qualidade dos produtos utilizados e entregues ao cliente. A marca surgiu em 2017, quando Fernanda ainda era estudante de gastronomia; depois de formada, ela se especializou em confeitaria e profissionalizou uma paixão pessoal: brigadeiros.",
+      "Em 2020, Fernanda começou a compartilhar seus conhecimentos sobre gastronomia nas redes sociais, e a demanda da confeitaria aumentou, levando à expansão para doces além dos brigadeiros.",
+      "A paixão pessoal por brigadeiros, o sucesso nas redes sociais e a expansão dos produtos foram os pilares do rebranding, traduzidos nos ícones da marca."
+    ],
+    "paleta": [
+      "#e7e3dc",
+      "#00453d",
+      "#cd886c",
+      "#6d4526"
+    ],
+    "slides": [
+      "p-01.jpg",
+      "p-02.jpg",
+      "p-04.jpg",
+      "p-05.jpg",
+      "p-06.jpg",
+      "p-07.jpg",
+      "p-08.jpg",
+      "p-09.jpg",
+      "p-10.jpg",
+      "p-11.jpg",
+      "p-12.jpg",
+      "p-13.jpg",
+      "p-14.jpg",
+      "p-15.jpg",
+      "p-16.jpg",
+      "p-17.jpg"
+    ]
+  }
+]
