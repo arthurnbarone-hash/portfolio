@@ -1241,3 +1241,9 @@ a {
 @media (max-width: 700px) {
   .slider-item { flex-basis: 88%; }
 }
+
+/* Destaques do texto Sobre mim */
+#sobre .sobre-texto strong {
+  color: var(--electric);
+  font-weight: 600;
+}
