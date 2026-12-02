@@ -210,22 +210,35 @@ a {
   background: var(--bg);
 }
 
-.hero-mark {
+.hero-mark-wrap {
   position: absolute;
   right: -8vw;
   top: 50%;
   width: min(62vw, 720px);
   height: min(60vw, 700px);
-  transform: translateY(-50%);
-  fill: var(--ciel);
-  opacity: 0.07;
+  margin-top: calc(min(60vw, 700px) / -2);
   pointer-events: none;
-  animation: float 14s ease-in-out infinite;
+  will-change: transform;
 }
 
-@keyframes float {
-  0%, 100% { transform: translateY(-50%) rotate(0deg); }
-  50% { transform: translateY(-53%) rotate(6deg); }
+.hero-mark {
+  display: block;
+  width: 100%;
+  height: 100%;
+  fill: var(--ciel);
+  opacity: 0.1;
+  transform-origin: 50% 50%;
+  animation: mark-spin 36s linear infinite, mark-pulse 7s ease-in-out infinite;
+}
+
+/* Giro contínuo; o pulso varia a escala via propriedade separada */
+@keyframes mark-spin {
+  to { rotate: 360deg; }
+}
+
+@keyframes mark-pulse {
+  0%, 100% { scale: 1; opacity: 0.08; }
+  50% { scale: 1.12; opacity: 0.14; }
 }
 
 .hero-content {
@@ -263,7 +276,7 @@ a {
   font-weight: 400;
   letter-spacing: -0.04em;
   line-height: 1.05;
-  min-height: 3.3em;
+  min-height: 2.2em;
   margin-bottom: 1.5rem;
   color: var(--ink);
 }
@@ -276,25 +289,6 @@ a {
 .line-bold {
   font-weight: 800;
   white-space: nowrap;
-}
-
-.line-emoji {
-  font-size: 0.35em;
-  display: inline-block;
-  height: 1.5em;
-  line-height: 1.5em;
-  margin-top: 0.6em;
-  animation: emoji-in 0.3s ease-out;
-}
-
-.line-emoji img {
-  height: 100%;
-  vertical-align: middle;
-}
-
-@keyframes emoji-in {
-  from { opacity: 0; transform: translateY(6px) scale(0.7); }
-  to { opacity: 1; transform: translateY(0) scale(1); }
 }
 
 #typewriter .cursor {
@@ -803,11 +797,11 @@ a {
     gap: 1rem;
   }
 
-  .hero-mark {
+  .hero-mark-wrap {
     right: -30vw;
     width: 110vw;
     height: 106vw;
-    opacity: 0.06;
+    margin-top: -53vw;
   }
 }
 
@@ -875,12 +869,12 @@ a {
 
 #atuacao { --accent: var(--orange); }
 
-#design {
+#identidades-visuais {
   --accent: var(--orange);
   background: var(--beige);
   border-top: none;
 }
-#design .area-num { -webkit-text-stroke-color: rgba(255, 90, 0, 0.35); }
+#identidades-visuais .area-num { -webkit-text-stroke-color: rgba(255, 90, 0, 0.35); }
 
 #social {
   --accent: #fff;
@@ -902,38 +896,10 @@ a {
 
 /* ---------- Subcategorias e projetos ---------- */
 
-.subcat {
-  margin-top: 4rem;
-}
 
-.subcat-head {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 1rem;
-  margin-bottom: 1.5rem;
-  padding-bottom: 1rem;
-  border-bottom: 1px solid rgba(26, 26, 26, 0.12);
-}
 
-.subcat-head h3 {
-  font-size: 1.35rem;
-  font-weight: 700;
-  letter-spacing: -0.02em;
-  color: var(--ink);
-}
 
-.subcat-head span {
-  font-size: 0.85rem;
-  color: rgba(26, 26, 26, 0.55);
-}
 
-.projetos {
-  list-style: none;
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1.5rem;
-}
 
 .projeto-card {
   display: block;
@@ -1188,11 +1154,89 @@ a {
 }
 
 @media (max-width: 700px) {
-  .projetos { grid-template-columns: 1fr; }
   .projeto-nav { grid-template-columns: 1fr; }
   .projeto-conceito { grid-template-columns: 1fr; gap: 2.5rem; }
   .slides { gap: 0.75rem; }
   .slide { border-radius: 10px; }
   .projeto-nav .next { text-align: left; }
   .projeto-thumb::after { opacity: 1; transform: none; }
+}
+
+/* ---------- Slider de identidades visuais ---------- */
+
+.slider {
+  margin-top: 3.5rem;
+}
+
+.slider-viewport {
+  overflow: hidden;
+  margin: 0 -0.75rem;
+  padding: 0.5rem 0 2rem;
+}
+
+.slider-track {
+  list-style: none;
+  display: flex;
+  transition: transform 0.8s var(--ease);
+  will-change: transform;
+}
+
+.slider-item {
+  flex: 0 0 50%;
+  padding: 0 0.75rem;
+}
+
+.slider-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.slider-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid rgba(26, 26, 26, 0.2);
+  background: transparent;
+  color: var(--ink);
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.slider-btn:hover {
+  background: var(--orange);
+  border-color: var(--orange);
+  color: #fff;
+}
+
+.slider-dots {
+  display: flex;
+  gap: 8px;
+}
+
+.slider-dots button {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: none;
+  border-radius: 999px;
+  background: rgba(26, 26, 26, 0.2);
+  cursor: pointer;
+  transition: width 0.35s var(--ease), background 0.3s ease;
+}
+
+.slider-dots button.active {
+  width: 28px;
+  background: var(--orange);
+}
+
+/* barra de progresso do autoplay */
+.slider-dots button.active.playing {
+  background: linear-gradient(90deg, var(--orange) var(--p, 0%), rgba(255, 90, 0, 0.35) var(--p, 0%));
+}
+
+@media (max-width: 700px) {
+  .slider-item { flex-basis: 88%; }
 }

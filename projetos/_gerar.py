@@ -63,7 +63,7 @@ def pagina(i, p):
       </button>
       <nav class="site-nav" id="site-nav">
         <a href="../index.html#sobre">Sobre mim</a>
-        <a href="../index.html#design" class="active">Design</a>
+        <a href="../index.html#identidades-visuais" class="active">Identidades visuais</a>
         <a href="../index.html#social">Social Media</a>
         <a href="../index.html#audiovisual">Audio Visual</a>
         <a href="../index.html#atuacao" class="nav-cta">Serviços</a>
@@ -75,7 +75,7 @@ def pagina(i, p):
     <section class="projeto-hero">
       <div class="section-content">
         <a href="../index.html#identidades-visuais" class="voltar">← Identidades visuais</a>
-        <p class="eyebrow">Design · Identidade visual</p>
+        <p class="eyebrow">Portfólio · Identidade visual</p>
         <h1>{html.escape(p["nome"])}</h1>
         <p class="lead">{html.escape(p["descricao"])}</p>
         <ul class="projeto-meta">{meta}</ul>
