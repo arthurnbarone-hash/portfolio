@@ -637,20 +637,9 @@ a {
 
 
 .area-grid {
-  display: grid;
-  grid-template-columns: 220px 1fr;
-  gap: 3rem;
-  align-items: start;
+  display: block;
 }
 
-.area-num {
-  font-size: clamp(4rem, 9vw, 7.5rem);
-  font-weight: 800;
-  line-height: 0.9;
-  letter-spacing: -0.06em;
-  color: transparent;
-  -webkit-text-stroke: 1.5px #c9cff5;
-}
 
 .area-grid p:last-child {
   max-width: 620px;
@@ -791,10 +780,6 @@ a {
     opacity: 1;
   }
 
-  .area-grid {
-    grid-template-columns: 1fr;
-    gap: 1rem;
-  }
 
   .hero-mark-wrap {
     right: -30vw;
@@ -875,7 +860,6 @@ a {
   background: var(--mist);
   border-top: none;
 }
-#identidades-visuais .area-num { -webkit-text-stroke-color: rgba(32, 56, 226, 0.35); }
 
 #social {
   --accent: #fff;
@@ -893,7 +877,6 @@ a {
 
 #social p, #audiovisual p { color: rgba(255, 255, 255, 0.88); }
 #social .eyebrow, #audiovisual .eyebrow { color: rgba(255, 255, 255, 0.7); }
-#social .area-num, #audiovisual .area-num { -webkit-text-stroke-color: rgba(255, 255, 255, 0.4); }
 
 /* ---------- Subcategorias e projetos ---------- */
 
