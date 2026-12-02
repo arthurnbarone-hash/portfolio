@@ -1,8 +1,8 @@
 """Gera as páginas de projeto a partir de projetos.json.
 
 Uso: python3 projetos/_gerar.py
-Para incluir a apresentação do Canva, preencha "embed" em projetos.json
-com o link de visualização (…/view?embed).
+Cada projeto lista em "slides" as imagens de assets/projetos/<slug>/
+(páginas da apresentação). Sem slides, a página mostra só a capa.
 """
 import json, re, html, pathlib
 
@@ -18,11 +18,24 @@ def pagina(i, p):
         f'<li><span>{html.escape(k)}</span><strong>{html.escape(v)}</strong></li>'
         for k, v in p["meta"].items()
     )
-    if p.get("embed"):
-        midia = (f'<iframe src="{html.escape(p["embed"])}" loading="lazy" allowfullscreen '
-                 f'allow="fullscreen" title="Apresentação {html.escape(p["nome"])}"></iframe>')
+    nome = html.escape(p["nome"])
+    if p.get("slides"):
+        midia = "\n".join(
+            f'<figure class="slide"><img src="../assets/projetos/{p["slug"]}/{f}" '
+            f'alt="{nome}: página {n} da apresentação" width="1600" height="900"'
+            f'{"" if n == 1 else " loading=\"lazy\""}></figure>'
+            for n, f in enumerate(p["slides"], 1)
+        )
     else:
-        midia = f'<img src="../assets/projetos/{p["slug"]}.jpg" alt="Capa do projeto {html.escape(p["nome"])}">'
+        midia = f'<figure class="slide"><img src="../assets/projetos/{p["slug"]}.jpg" alt="Capa do projeto {nome}"></figure>'
+    conceito = ""
+    if p.get("conceito"):
+        paras = "".join(f"<p>{html.escape(t)}</p>" for t in p["conceito"])
+        cores = "".join(
+            f'<li><span style="background:{c}"></span>{c.upper()}</li>' for c in p.get("paleta", [])
+        )
+        paleta = f'<div><h2>Paleta</h2><ul class="paleta">{cores}</ul></div>' if cores else ""
+        conceito = f'<div class="projeto-conceito"><div><h2>Conceito</h2>{paras}</div>{paleta}</div>'
     return f'''<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -71,7 +84,8 @@ def pagina(i, p):
 
     <section class="projeto-corpo">
       <div class="section-content">
-        <div class="projeto-embed">{midia}</div>
+        {conceito}
+        <div class="slides">{midia}</div>
         <nav class="projeto-nav" aria-label="Outros projetos">
           <a href="{ant["slug"]}.html" class="prev"><span>← Anterior</span><strong>{html.escape(ant["nome"])}</strong></a>
           <a href="{prox["slug"]}.html" class="next"><span>Próximo →</span><strong>{html.escape(prox["nome"])}</strong></a>
