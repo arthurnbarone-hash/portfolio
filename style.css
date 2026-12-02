@@ -2,16 +2,15 @@
   /* Paleta */
   --electric: #2038e2;
   --ciel: #007bff;
-  --orange: #ff5a00;
-  --beige: #ffe6d0;
+  --electric-light: #5b6bff;
+  --mist: #f2f3f5;
   --charcoal: #1a1a1a;
-  --red: var(--orange);
   --ink: var(--charcoal);
   --text: #3d3d3d;
   --muted: #8a8a8a;
   --line: #ececec;
   --bg: #ffffff;
-  --bg-soft: #fff4ea;
+  --bg-soft: var(--mist);
   --radius: 18px;
   --header-h: 72px;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
@@ -47,11 +46,11 @@ a {
 
 /* Cada seção define sua própria cor de destaque em --accent */
 .line-bold {
-  color: var(--orange);
+  color: var(--electric);
 }
 
 .section-content h2 {
-  color: var(--accent, var(--orange));
+  color: var(--accent, var(--electric));
 }
 
 /* ---------- Header ---------- */
@@ -99,7 +98,7 @@ a {
 }
 
 .brand:hover .brand-logo {
-  fill: var(--orange);
+  fill: var(--electric);
 }
 
 .site-nav {
@@ -127,7 +126,7 @@ a {
   bottom: -2px;
   width: 100%;
   height: 2px;
-  background: var(--orange);
+  background: var(--electric);
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 0.35s var(--ease);
@@ -267,8 +266,8 @@ a {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: var(--orange);
-  box-shadow: 0 0 0 4px rgba(255, 90, 0, 0.14);
+  background: var(--electric);
+  box-shadow: 0 0 0 4px rgba(32, 56, 226, 0.14);
 }
 
 #typewriter {
@@ -332,12 +331,12 @@ a {
 
 .btn-primary {
   color: #fff;
-  background: var(--orange);
-  box-shadow: 0 10px 30px -10px rgba(255, 90, 0, 0.55);
+  background: var(--electric);
+  box-shadow: 0 10px 30px -10px rgba(32, 56, 226, 0.55);
 }
 
 .btn-primary:hover {
-  background: var(--electric);
+  background: var(--ciel);
   transform: translateY(-2px);
   box-shadow: 0 16px 36px -10px rgba(32, 56, 226, 0.55);
 }
@@ -520,7 +519,7 @@ a {
 
 .carousel-dot.active {
   width: 24px;
-  background: var(--orange);
+  background: var(--electric);
 }
 
 .sobre-texto {
@@ -620,13 +619,13 @@ a {
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.1em;
-  color: var(--orange);
+  color: var(--electric);
 }
 
 .servicos li:hover {
   transform: translateY(-4px);
-  border-color: var(--orange);
-  background: rgba(255, 90, 0, 0.08);
+  border-color: var(--electric);
+  background: rgba(32, 56, 226, 0.08);
 }
 
 /* Áreas */
@@ -650,7 +649,7 @@ a {
   line-height: 0.9;
   letter-spacing: -0.06em;
   color: transparent;
-  -webkit-text-stroke: 1.5px #f3c9a6;
+  -webkit-text-stroke: 1.5px #c9cff5;
 }
 
 .area-grid p:last-child {
@@ -672,7 +671,7 @@ a {
   position: absolute;
   inset: 0 0 auto 0;
   height: 6px;
-  background: linear-gradient(90deg, var(--ciel) 0 25%, var(--orange) 25% 50%, var(--beige) 50% 75%, var(--electric) 75% 100%);
+  background: linear-gradient(90deg, var(--ciel) 0 25%, var(--electric) 25% 50%, var(--electric-light) 50% 75%, var(--mist) 75% 100%);
 }
 
 .footer-inner {
@@ -685,7 +684,7 @@ a {
   width: min(100%, 520px);
   aspect-ratio: 1763 / 400;
   height: auto;
-  fill: var(--beige);
+  fill: var(--mist);
 }
 
 .footer-tag {
@@ -867,14 +866,16 @@ a {
 #sobre .carousel-dot.active { background: var(--electric); }
 #sobre .carousel-btn:hover { background: var(--electric); }
 
-#atuacao { --accent: var(--orange); }
+#atuacao { --accent: var(--electric-light); }
+#atuacao .servicos li::before { color: var(--electric-light); }
+#atuacao .servicos li:hover { border-color: var(--electric-light); background: rgba(91, 107, 255, 0.1); }
 
 #identidades-visuais {
-  --accent: var(--orange);
-  background: var(--beige);
+  --accent: var(--electric);
+  background: var(--mist);
   border-top: none;
 }
-#identidades-visuais .area-num { -webkit-text-stroke-color: rgba(255, 90, 0, 0.35); }
+#identidades-visuais .area-num { -webkit-text-stroke-color: rgba(32, 56, 226, 0.35); }
 
 #social {
   --accent: #fff;
@@ -884,7 +885,7 @@ a {
 }
 
 #audiovisual {
-  --accent: var(--beige);
+  --accent: var(--mist);
   background: var(--electric);
   color: #fff;
   border-top: none;
@@ -931,7 +932,7 @@ a {
   bottom: 14px;
   padding: 0.5rem 0.9rem;
   border-radius: 999px;
-  background: var(--orange);
+  background: var(--electric);
   color: #fff;
   font-size: 0.8rem;
   font-weight: 600;
@@ -1133,7 +1134,7 @@ a {
 }
 
 .projeto-nav a:hover {
-  border-color: var(--orange);
+  border-color: var(--electric);
   transform: translateY(-3px);
 }
 
@@ -1206,8 +1207,8 @@ a {
 }
 
 .slider-btn:hover {
-  background: var(--orange);
-  border-color: var(--orange);
+  background: var(--electric);
+  border-color: var(--electric);
   color: #fff;
 }
 
@@ -1229,12 +1230,12 @@ a {
 
 .slider-dots button.active {
   width: 28px;
-  background: var(--orange);
+  background: var(--electric);
 }
 
 /* barra de progresso do autoplay */
 .slider-dots button.active.playing {
-  background: linear-gradient(90deg, var(--orange) var(--p, 0%), rgba(255, 90, 0, 0.35) var(--p, 0%));
+  background: linear-gradient(90deg, var(--electric) var(--p, 0%), rgba(32, 56, 226, 0.35) var(--p, 0%));
 }
 
 @media (max-width: 700px) {
