@@ -575,9 +575,6 @@ a {
   position: relative;
 }
 
-.section-dark .eyebrow {
-  color: #8f8f8f;
-}
 
 .section-dark .lead {
   color: #bdbdbd;
@@ -876,7 +873,6 @@ a {
 }
 
 #social p, #audiovisual p { color: rgba(255, 255, 255, 0.88); }
-#social .eyebrow, #audiovisual .eyebrow { color: rgba(255, 255, 255, 0.7); }
 
 /* ---------- Subcategorias e projetos ---------- */
 
