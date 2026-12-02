@@ -113,3 +113,6 @@ def pagina(i, p):
 for i, p in enumerate(projetos):
     (raiz / "projetos" / f'{p["slug"]}.html').write_text(pagina(i, p), encoding="utf-8")
     print("ok", p["slug"])
+
+import runpy
+runpy.run_path(str(raiz / "projetos" / "_versao.py"))
